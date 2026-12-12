@@ -58,6 +58,23 @@
     status.className = 'form-status' + (kind ? ' ' + kind : '');
   }
 
+  // Loading rule: every loading state shows the Creator logo spinning around its centre dot
+  // (see "Loading indicators" in README.md). Never a generic spinner.
+  function setLoading(msg) {
+    status.className = 'form-status';
+    status.textContent = '';
+    var spinner = document.createElement('span');
+    spinner.className = 'logo-spinner';
+    var mark = document.createElement('img');
+    mark.src = 'assets/mark.svg';
+    mark.alt = '';
+    mark.width = 20;
+    mark.height = 20;
+    spinner.appendChild(mark);
+    status.appendChild(spinner);
+    status.appendChild(document.createTextNode(msg));
+  }
+
   if (back) {
     setStatus(back[1] === 'sent' ? 'Thanks! Your message is on its way.' : 'Something went wrong. Please try again.', back[1] === 'sent' ? 'ok' : 'err');
   }
@@ -73,7 +90,8 @@
 
     var btn = form.querySelector('button[type=submit]');
     btn.disabled = true;
-    setStatus('Sending…');
+    btn.setAttribute('aria-busy', 'true');
+    setLoading('Sending…');
 
     fetch(form.action, {
       method: 'POST',
@@ -93,6 +111,6 @@
         }
       })
       .catch(function () { setStatus('We couldn\'t reach the server. Please try again in a minute.', 'err'); })
-      .then(function () { btn.disabled = false; });
+      .then(function () { btn.disabled = false; btn.removeAttribute('aria-busy'); });
   });
 })();
