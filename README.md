@@ -16,7 +16,8 @@ Design: the "Field Notes" edition (light palette, Manrope + Fraunces, blue accen
 |---|---|
 | `index.html` | The whole page: hero, features, agents, download, privacy, contact |
 | `assets/styles.css`, `assets/main.js` | Styles and the small script (download links, contact form) |
-| `assets/icon.svg` | The Creator app icon |
+| `assets/icon.svg`, `assets/mark.svg` | The Creator app icon (umbrella on a paper square) and the bare umbrella logo |
+| `assets/favicon.svg`, `assets/apple-touch-icon.png` | Browser tab icon (switches to the night version in dark mode) and home-screen icon |
 | `api/contact.php` | Server-side contact form endpoint |
 | `config.example.php` | Template for the server-only contact settings |
 | `.htaccess` | Security headers, crawler rules and blocks for repo-only files (Apache/Hostinger) |
