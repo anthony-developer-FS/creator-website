@@ -2,6 +2,19 @@
 Options -Indexes
 DirectoryIndex index.html
 
+# Search engines: only the production domain may be crawled or indexed.
+# Any other host (test sites, temporary Hostinger domains) gets a robots.txt that
+# blocks every crawler, plus a noindex header on every response.
+SetEnvIfNoCase Host "^(www\.)?getcreator\.studio$" CREATOR_PRODUCTION
+<IfModule mod_rewrite.c>
+  RewriteEngine On
+  RewriteCond %{HTTP_HOST} !^(www\.)?getcreator\.studio$ [NC]
+  RewriteRule ^robots\.txt$ robots-staging.txt [L]
+</IfModule>
+<IfModule mod_headers.c>
+  Header always set X-Robots-Tag "noindex, nofollow, noarchive" env=!CREATOR_PRODUCTION
+</IfModule>
+
 # Never serve repo-only files if the whole repo is deployed to the web root.
 <FilesMatch "^(README\.md|config\.example\.php|creator-contact-config\.php|\.gitignore)$">
   Require all denied

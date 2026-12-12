@@ -19,7 +19,8 @@ Design: the "Field Notes" edition (light palette, Manrope + Fraunces, blue accen
 | `assets/icon.svg` | The Creator app icon |
 | `api/contact.php` | Server-side contact form endpoint |
 | `config.example.php` | Template for the server-only contact settings |
-| `.htaccess` | Security headers and blocks for repo-only files (Apache/Hostinger) |
+| `.htaccess` | Security headers, crawler rules and blocks for repo-only files (Apache/Hostinger) |
+| `robots.txt`, `robots-staging.txt` | Crawler rules for production and for every test host |
 | `tests/contact-test.sh` | Checks the contact endpoint with a fake mail sender |
 
 No build step: it is plain HTML, CSS and JavaScript plus one PHP file.
@@ -35,6 +36,10 @@ The form posts to `api/contact.php` on our own server, which validates the messa
 **No secrets in the repo or the browser.** Settings live in `creator-contact-config.php` on the server, one level above the web root (on Hostinger: `domains/<domain>/creator-contact-config.php`, next to `public_html`). Copy `config.example.php` there and fill it in. You can also point `CREATOR_CONTACT_CONFIG` at another path.
 
 Until that file exists, the form answers "not set up yet".
+
+## Search engines
+
+Only `getcreator.studio` may be indexed. `.htaccess` serves `robots-staging.txt` (block everything) and an `X-Robots-Tag: noindex` header on every other host, so test sites stay out of search results without any change at release time.
 
 ## Run locally
 

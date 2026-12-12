@@ -1,0 +1,3 @@
+# Production (getcreator.studio). Every other host gets robots-staging.txt (see .htaccess).
+User-agent: *
+Allow: /
