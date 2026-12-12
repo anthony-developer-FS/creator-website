@@ -26,6 +26,12 @@ Design: the "Field Notes" edition (light palette, Manrope + Fraunces, blue accen
 
 No build step: it is plain HTML, CSS and JavaScript plus one PHP file.
 
+## Loading indicators
+
+Every loading animation on the site is the Creator logo (`assets/mark.svg`, the Canopy umbrella) spinning around its centre dot. No generic CSS spinners or dots. Use the `.logo-spinner` class with the mark inside it (see `setLoading()` in `assets/main.js`): it turns once every 1.6 s about the centre, and with `prefers-reduced-motion` it pulses gently instead. The site is light only, so it uses the light logo; if a dark mode is added, swap in the night mark (canopy `#7f9fff`, dot `#eef0ea`). The app follows the same rule (`docs/design/loading.md` in the Creator repo).
+
+Today the only loading state is the contact form while a message is sending.
+
 ## Download buttons
 
 The buttons link to the latest release in [Creator-releases](https://github.com/anthony-developer-FS/Creator-releases/releases/latest). When the page loads, the script asks GitHub's public API for the latest release and points the buttons straight at `Creator-Setup-x.y.z.exe` and the `.dmg`. If that lookup fails, the buttons still go to the release page.

@@ -134,7 +134,7 @@ a.provider:hover b { color: var(--accent); }
 .contact-form input:focus, .contact-form select:focus, .contact-form textarea:focus { outline: 2px solid var(--accent); outline-offset: 0; border-color: transparent; }
 .contact-form .btn { justify-self: start; }
 .hp { position: absolute; left: -10000px; width: 1px; height: 1px; overflow: hidden; }
-.form-status { margin: 0; min-height: 1.5em; font-weight: 600; }
+.form-status { margin: 0; min-height: 1.5em; font-weight: 600; display: flex; align-items: center; gap: 8px; }
 .form-status.ok { color: #1d7a46; }
 .form-status.err { color: #b3261e; }
 
@@ -163,3 +163,10 @@ a.provider:hover b { color: var(--accent); }
   .ap-side { display: none; }
   .ap-cols { grid-template-columns: 1fr; }
 }
+
+/* Loading indicator: the Creator logo spinning around its centre dot. Every loading state uses it (README.md, "Loading indicators"). */
+.logo-spinner { display: inline-flex; flex: none; }
+.logo-spinner img { display: block; transform-origin: 50% 50%; animation: logo-spin 1.6s linear infinite; }
+@keyframes logo-spin { to { transform: rotate(360deg); } }
+@keyframes logo-pulse { 50% { opacity: .45; } }
+@media (prefers-reduced-motion: reduce) { .logo-spinner img { animation: logo-pulse 2.4s ease-in-out infinite; } }
