@@ -54,8 +54,6 @@ h3 { font-size: 17px; margin: 0 0 8px; }
 .header-inner { display: flex; align-items: center; gap: 24px; height: 64px; }
 .brand { display: inline-flex; align-items: center; gap: 10px; font-size: 21px; text-decoration: none; }
 .brand img { display: block; }
-/* Outside the menu bar the logo sits above the name, both left-aligned. */
-.brand-stacked { flex-direction: column; align-items: flex-start; gap: 6px; }
 .site-nav { display: flex; gap: 22px; margin-left: auto; }
 .site-nav a { color: var(--muted); text-decoration: none; font-weight: 600; font-size: 14px; }
 .site-nav a:hover { color: var(--ink); }
