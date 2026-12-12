@@ -1,11 +1,1 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="1024" viewBox="0 0 1024 1024">
-  <defs>
-    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0" stop-color="#4F6BF5"/>
-      <stop offset="1" stop-color="#8B4DF0"/>
-    </linearGradient>
-  </defs>
-  <rect width="1024" height="1024" rx="224" fill="url(#bg)"/>
-  <path fill="#FFFFFF" d="M779.5 752.9 A360 360 0 1 1 779.5 271.1 L690.3 351.4 A240 240 0 1 0 690.3 672.6 Z"/>
-  <circle cx="812" cy="512" r="46" fill="#FFC857"/>
-</svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="1024" viewBox="0 0 1024 1024"><rect width="1024" height="1024" rx="230" fill="#E8E9E2"/><g transform="translate(152 152) scale(7.2)"><path d="M50 50L50 8Q62.18 20.6 79.7 20.3ZM50 50L92 50Q79.4 62.18 79.7 79.7ZM50 50L50 92Q37.82 79.4 20.3 79.7ZM50 50L8 50Q20.6 37.82 20.3 20.3Z" fill="#2456D8" fill-opacity="0.22"/><g fill="none" stroke="#2456D8" stroke-linecap="round" stroke-linejoin="round"><path d="M50 8 Q62.18 20.6 79.7 20.3 Q79.4 37.82 92 50 Q79.4 62.18 79.7 79.7 Q62.18 79.4 50 92 Q37.82 79.4 20.3 79.7 Q20.6 62.18 8 50 Q20.6 37.82 20.3 20.3 Q37.82 20.6 50 8Z" stroke-width="4.6"/><g stroke-width="2.8"><line x1="50" y1="50" x2="50" y2="8"/><line x1="50" y1="50" x2="79.7" y2="20.3"/><line x1="50" y1="50" x2="92" y2="50"/><line x1="50" y1="50" x2="79.7" y2="79.7"/><line x1="50" y1="50" x2="50" y2="92"/><line x1="50" y1="50" x2="20.3" y2="79.7"/><line x1="50" y1="50" x2="8" y2="50"/><line x1="50" y1="50" x2="20.3" y2="20.3"/></g></g><circle cx="50" cy="50" r="5.5" fill="#17243A"/></g></svg>
