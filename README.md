@@ -1,6 +1,6 @@
-# Creator website
+# Creator Studio website
 
-The landing page for **Creator**, the desktop app that gives your AI agents (Claude Code, Codex, OpenCode) and your projects one home. People download the app here and can reach us through the contact form.
+The landing page for **Creator Studio**, the desktop app that gives your AI agents (Claude Code, Codex, OpenCode) and your projects one home. People download the app here and can reach us through the contact form.
 
 Design: the "Field Notes" edition (light palette, Manrope + Fraunces, blue accent `#2456d8`, soft panels, pill buttons). It matches the app's redesign.
 
