@@ -6,8 +6,8 @@ Design: the "Field Notes" edition (light palette, Manrope + Fraunces, blue accen
 
 ## Branches
 
-- `development`: all work lands here through pull requests.
-- `deploy`: what is live. Merge `development` into `deploy` only to release.
+- `development`: all work lands here. No CI runs on it, so run `bash tests/contact-test.sh` and `php -l api/contact.php` before pushing.
+- `deploy`: what is live. Merge `development` into `deploy` only to release; that pull request runs the CI checks.
 - `main`: the repository's starting point; not used for releases.
 
 ## What's here

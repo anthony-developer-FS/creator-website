@@ -1,9 +1,12 @@
 name: CI
+# Nothing runs on `development`: work collects there and is checked once, on the
+# pull request from development into deploy (and again when deploy goes live).
 on:
   pull_request:
-    branches: [development, deploy]
+    branches: [deploy]
   push:
-    branches: [development, deploy]
+    branches: [deploy]
+  workflow_dispatch:
 jobs:
   check:
     runs-on: ubuntu-latest
